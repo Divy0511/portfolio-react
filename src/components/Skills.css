@@ -1,0 +1,60 @@
+.sk-wrap {
+  z-index: 2;
+  width: 100%;
+  max-width: 88vw;
+  padding: clamp(16px, 3vh, 36px) clamp(20px, 4vw, 60px);
+}
+.sk-wrap h2 {
+  font-size: clamp(36px, 4.5vw, 62px);
+  font-weight: 900;
+  letter-spacing: -2.5px;
+  color: #28093a;
+  margin-bottom: 6px;
+}
+.sk-wrap .sub {
+  font-size: clamp(12px, 1vw, 15px);
+  color: #3a3a3a;
+  margin-bottom: clamp(14px, 2vh, 24px);
+}
+.skgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: #111;
+  border: 1px solid #1a1a1a;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.sktile {
+  background: #000;
+  padding: clamp(16px, 2vh, 26px) clamp(14px, 1.5vw, 22px);
+  transition: background .2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.sktile:hover { background: #060606; }
+.sk-icon {
+  width: clamp(40px, 3.5vw, 54px);
+  height: clamp(40px, 3.5vw, 54px);
+  border-radius: 10px;
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: clamp(8px, 1.2vh, 14px);
+}
+.sk-n {
+  font-size: clamp(12px, 1.1vw, 15px);
+  font-weight: 800;
+  color: #ece3e3;
+  letter-spacing: -.3px;
+  margin-bottom: 4px;
+}
+.sk-d {
+  font-size: clamp(9px, .8vw, 12px);
+  color: #4e637e;
+  line-height: 1.5;
+}
