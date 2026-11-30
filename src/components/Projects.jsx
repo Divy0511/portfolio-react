@@ -1,6 +1,8 @@
 import React, { useState, useRef } from 'react';
 import { useWireframe } from '../hooks/useWireframe';
 import './Projects.css';
+import { ArtifactMeta, PageFooter } from './Shared';
+import { ARTIFACT_CONFIG } from '../data/artifactConfig';
 
 function ProjectsBg() {
   const canvasRef = useRef(null);
@@ -134,7 +136,9 @@ const PROJECTS = [
     tags: [['Python','w'],['SQL','w'],['Power BI','g']],
     url: 'https://github.com/Divy0511/Data-Cleaning-Project-Layoffs',
     image: 'layoffs',
-    description: 'End-to-end data analysis pipeline on 12,000+ global tech layoff records spanning 2020–2024. Built a full ETL pipeline using SQL (CTEs, window functions) to clean and standardize unstructured data, resolving 2,500+ inconsistencies. Identified the tech sector as responsible for 38% of total layoffs during 2022–2023. Visualized macroeconomic trends and industry breakdowns in Power BI.',
+    description: 'ETL pipeline with SQL (CTEs, window functions) and Python (Pandas) on 12,000+ layoff records. Cleaned and standardized the data, resolved 2,500+ inconsistencies, and built Power BI visualizations that identified the 38% tech-sector trend.',
+    role: 'Sole developer and analyst.',
+    artifactKey: 'layoffs',
     highlights: ['12K+ records processed','2,500+ inconsistencies resolved','38% tech sector identified','Full ETL pipeline'],
   },
   {
@@ -144,7 +148,9 @@ const PROJECTS = [
     tags: [['MySQL','w'],['ERD','g'],['SQL','w']],
     url: 'https://github.com/Divy0511/Car-Rental-Database-System-',
     image: 'cardb',
-    description: 'Full relational database modelled after Rentalcars.com, built for EECS 3421 — Database Systems. Designed a normalized schema (1NF–3NF) across 8 interconnected tables covering customers, vehicles, reservations, payments, locations, and extras. Enforced entity, referential, and domain integrity. Wrote complex SQL queries generating BI reports on rental demand, vehicle utilization (78% fleet efficiency), and customer segmentation.',
+    description: 'Normalized 3NF MySQL database across 8 tables with ER documentation and BI queries for rental demand, vehicle utilization, and customer segmentation.',
+    role: 'Database designer and SQL developer (EECS 3421).',
+    artifactKey: 'carRental',
     highlights: ['8 interconnected tables','3NF normalization','78% fleet efficiency','BI reporting queries'],
   },
   {
@@ -154,7 +160,9 @@ const PROJECTS = [
     tags: [['Java','w'],['Spring Boot','w'],['API','g']],
     url: 'https://github.com/Divy0511',
     image: 'stockeasy',
-    description: 'Backend infrastructure for a real-time stock trading simulator built with Java and Spring Boot. Integrated external market data APIs to process live pricing feeds. Implemented core analytics including portfolio tracking, transaction history logging, and live P&L calculations achieving 99.9% accuracy across 500+ test cases. Collaborated via GitHub on API integration and code reviews.',
+    description: 'Java and Spring Boot backend with real-time market data APIs and 99.9% P&L accuracy across 500+ test cases.',
+    role: 'Backend developer (Java, Spring Boot).',
+    artifactKey: 'stockEasy',
     highlights: ['Real-time market data API','99.9% P&L accuracy','500+ test cases','Spring Boot backend'],
   },
   {
@@ -179,7 +187,8 @@ const PROJECTS = [
   },
 ];
 
-export default function Projects() {
+export default function Projects({ onHome }) {
+  const propsOnHome = onHome;
   const [expanded, setExpanded] = useState(() => new Set(PROJECTS.map(p => p.num)));
 
   const toggle = (num) => {
@@ -223,6 +232,7 @@ export default function Projects() {
                 <div className="pcard-detail-img">{ProjectImages[p.image]}</div>
                 <div className="pcard-detail-right">
                   <p className="pcard-desc">{p.description}</p>
+                  {p.role && <p className="pcard-role"><strong>My role:</strong> {p.role}</p>}
                   <div className="pcard-highlights">
                     {p.highlights.map((h) => (
                       <span key={h} className="highlight-tag">{h}</span>
@@ -236,12 +246,15 @@ export default function Projects() {
                   >
                     View on GitHub ↗
                   </a>
+                  {p.artifactKey && <ArtifactMeta {...ARTIFACT_CONFIG.projects[p.artifactKey]} />}
                 </div>
               </div>
             )}
           </div>
         ))}
       </div>
+      <button className="home-link" onClick={propsOnHome}>Home</button>
+      <PageFooter onHome={propsOnHome} />
       </div>
     </>
   );

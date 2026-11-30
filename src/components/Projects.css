@@ -135,7 +135,7 @@
 }
 .pcard-desc {
   font-size: clamp(11px, .95vw, 14px);
-  color: #555;
+  color: #aaa;
   line-height: 1.8;
   font-weight: 300;
 }
@@ -164,4 +164,4 @@
   transition: opacity .2s;
   align-self: flex-start;
 }
-.pcard-link:hover { opacity: 1; }
+.pcard-link:hover { opacity: 1; }.pcard-role{color:#bbb;font-size:13px}.proj-page{overflow-y:auto}

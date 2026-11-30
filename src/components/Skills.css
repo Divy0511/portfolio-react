@@ -8,12 +8,12 @@
   font-size: clamp(36px, 4.5vw, 62px);
   font-weight: 900;
   letter-spacing: -2.5px;
-  color: #28093a;
+  color: #a87ad0;
   margin-bottom: 6px;
 }
 .sk-wrap .sub {
   font-size: clamp(12px, 1vw, 15px);
-  color: #3a3a3a;
+  color: #aaa;
   margin-bottom: clamp(14px, 2vh, 24px);
 }
 .skgrid {
@@ -55,6 +55,6 @@
 }
 .sk-d {
   font-size: clamp(9px, .8vw, 12px);
-  color: #4e637e;
+  color: #9aa9bb;
   line-height: 1.5;
 }

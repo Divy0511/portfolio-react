@@ -7,7 +7,7 @@ import Projects from './components/Projects';
 import Skills from './components/Skills';
 import Contact from './components/Contact';
 
-const PAGES = ['Home', 'About', 'Projects', 'Skills', 'Contact'];
+const PAGES = ['Home & About Me', 'Career', 'Projects', 'Skills', 'Contact'];
 
 export default function App() {
   const [cur, setCur] = useState(0);
@@ -38,11 +38,11 @@ export default function App() {
   }, [cur]);
 
   const pages = [
-    <Home key="home" onViewProjects={() => go(2)} onContact={() => go(4)} />,
-    <About key="about" />,
-    <Projects key="projects" />,
-    <Skills key="skills" />,
-    <Contact key="contact" />,
+    <Home key="home" onNavigate={go} />,
+    <About key="career" onHome={() => go(0)} />,
+    <Projects key="projects" onHome={() => go(0)} />,
+    <Skills key="skills" onHome={() => go(0)} />,
+    <Contact key="contact" onHome={() => go(0)} />,
   ];
 
   return (
@@ -63,7 +63,8 @@ export default function App() {
       {/* pages */}
       {pages.map((page, i) => {
         let cls = 'pg';
-        if (i === 2) cls += ' pg-projects'; // projects gets its own scroll behaviour
+        if (i === 2) cls += ' pg-scroll';
+        if (i === 0 || i === 1) cls += ' pg-about-scroll';
         if (i === cur) cls += ' show';
         else if (i === prev) cls += dir === 'down' ? ' hide-up' : ' hide-down';
         return (

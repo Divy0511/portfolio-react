@@ -1,6 +1,7 @@
 import React, { useRef, useEffect } from 'react';
 import { useWireframe } from '../hooks/useWireframe';
 import './Skills.css';
+import { PageFooter } from './Shared';
 
 const SKILLS = [
   { key: 'sql',   name: 'SQL & MySQL',    desc: 'CTEs, window functions, ETL, schema design' },
@@ -76,7 +77,7 @@ function SkillIcon({ type }) {
   return <canvas ref={ref} />;
 }
 
-export default function Skills() {
+export default function Skills({ onHome }) {
   const canvasRef = useRef(null);
   useWireframe(canvasRef, 'radar');
 
@@ -96,6 +97,8 @@ export default function Skills() {
             </div>
           ))}
         </div>
+        <button className="home-link" onClick={onHome}>Home</button>
+        <PageFooter onHome={onHome} />
       </div>
     </>
   );

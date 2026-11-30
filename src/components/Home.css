@@ -22,7 +22,7 @@
 }
 .home-h1 em {
   font-style: normal;
-  color: #2e2e2e;
+  color: #6a6a6a;
 }
 /* Add this new rule for your period */
 .accent-dot {
@@ -96,3 +96,5 @@
   letter-spacing: 1.5px;
   text-transform: uppercase;
 }
+
+.home-scroll{position:relative;width:100%;overflow-y:auto;height:100%;z-index:2}.home-inner{min-height:calc(100vh - 60px);display:flex;flex-direction:column;justify-content:center;padding-bottom:60px}.table-of-contents{max-width:720px;margin:28px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.table-of-contents .eyebrow{width:100%;color:#bbb}.table-of-contents button{background:#0b0b0b;color:#ddd;border:1px solid #333;border-radius:999px;padding:7px 11px;cursor:pointer}.peer-note{max-width:760px;margin:18px auto 0;color:#aaa;border:1px solid #252525;border-radius:12px;padding:12px}.about-section{width:min(88vw,1000px);margin:40px auto 20px;padding:24px;background:#080808;border:1px solid #202020;border-radius:16px}.about-section h2{font-size:48px;margin:0 0 14px}.about-section h3{margin:20px 0 6px}.about-section p{color:#bbb;line-height:1.75}.program-line{border-left:2px solid #edbb00;padding-left:12px}.linkedin-button{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;border:1px solid #444;border-radius:999px;padding:9px 16px}

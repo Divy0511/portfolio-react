@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import './Contact.css';
+import { PageFooter } from './Shared';
 
 function ShootingStars() {
   const canvasRef = useRef(null);
@@ -104,7 +105,7 @@ function ShootingStars() {
   );
 }
 
-export default function Contact() {
+export default function Contact({ onHome }) {
   return (
     <>
       <ShootingStars />
@@ -122,11 +123,12 @@ export default function Contact() {
           <a href="https://github.com/Divy0511" className="clink" target="_blank" rel="noopener noreferrer">
             ⌥ GitHub
           </a>
-          <a href="/resume.pdf" className="clink" target="_blank" rel="noopener noreferrer">
+          <a href="/Divy_Parikh_Resume_2027.pdf" className="clink" target="_blank" rel="noopener noreferrer">
             ↓ Resume
           </a>
         </div>
       </div>
+      <PageFooter onHome={onHome} />
     </>
   );
 }
