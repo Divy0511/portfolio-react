@@ -38,7 +38,6 @@ export default function Home({ onNavigate }) {
           ))}
         </nav>
 
-        <div className="peer-note"><strong>What I changed after peer review:</strong> I reorganized the portfolio around the Lassonde competency structure and added clearer navigation, competency tags, captions, and reflection sections so reviewers can locate and understand each artifact quickly.</div>
       </section>
 
       <section className="about-section" id="about">
