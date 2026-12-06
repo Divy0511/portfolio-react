@@ -8,7 +8,7 @@ export default function Home({ onNavigate }) {
   useWireframe(canvasRef, 'network');
 
   const toc = [
-    ['Home & About Me', 0], ['Career', 1], ['Projects', 2], ['Skills', 3], ['Contact', 4]
+    ['Home & About Me', 0], ['Career', 1], ['Goals', 2], ['Projects', 3], ['Skills', 4], ['Contact', 5]
   ];
 
   return (
@@ -22,8 +22,8 @@ export default function Home({ onNavigate }) {
         </div>
         <p className="home-p">CS student building analytical systems, data pipelines, and software that turns raw data into real decisions.</p>
         <div className="home-btns">
-          <button className="btn-solid" onClick={() => onNavigate(2)}>View projects</button>
-          <button className="btn-outline" onClick={() => onNavigate(4)}>Get in touch</button>
+          <button className="btn-solid" onClick={() => onNavigate(3)}>View projects</button>
+          <button className="btn-outline" onClick={() => onNavigate(5)}>Get in touch</button>
         </div>
         <div className="stats">
           <div className="st"><div className="st-n">12K+</div><div className="st-l">Records analysed</div></div>
@@ -48,6 +48,7 @@ export default function Home({ onNavigate }) {
         <h3>Career Goals</h3>
         <p>I want to build a career in data analytics and business intelligence, designing automated systems and dashboards that help organizations make faster, better-informed decisions.</p>
         <a className="linkedin-button" href="https://www.linkedin.com/in/divy-parikh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <p className="peer-note">Based on peer feedback, I added a Goals page with deadlines, measures, and action steps for each SMART goal, and added roles, results, and competency tags to my La Liga and Job Survey projects.</p>
       </section>
       <PageFooter />
     </div>

@@ -173,6 +173,8 @@ const PROJECTS = [
     url: 'https://github.com/Divy0511/La-Liga-Title-Performance-Analysis-2014-2025',
     image: 'laliga',
     description: 'Statistical deep-dive into a decade of La Liga title races from 2014 to 2025. Used Python and Pandas to collect, clean, and model performance data across seasons. Built visualizations showing win rates, point differentials, and head-to-head records between title contenders. Applied trend analysis and regression modelling to surface patterns in championship dominance.',
+    role: 'Personal project. I did all of the data collection, cleaning, modelling, and visualization myself.',
+    artifactKey: 'laLiga',
     highlights: ['11 seasons analysed','Statistical regression','Win rate modelling','Trend visualizations'],
   },
   {
@@ -183,6 +185,8 @@ const PROJECTS = [
     url: 'https://github.com/Divy0511/Job-Survey-Analytics',
     image: 'jobsurvey',
     description: 'Business intelligence dashboard built from a real-world data professional survey dataset. Cleaned and transformed raw survey responses in Excel, then built an interactive Power BI dashboard uncovering salary ranges by role, job satisfaction scores, work-life balance ratings, and career transition patterns. Designed for non-technical stakeholders to explore insights through slicers and KPI cards.',
+    role: 'Personal project. I cleaned the survey data in Excel and built the Power BI dashboard myself.',
+    artifactKey: 'jobSurvey',
     highlights: ['Interactive Power BI dashboard','Salary trend analysis','Job satisfaction KPIs','Stakeholder-ready design'],
   },
 ];
