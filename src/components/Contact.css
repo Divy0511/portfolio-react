@@ -9,13 +9,13 @@
   font-size: clamp(56px, 8vw, 110px);
   font-weight: 900;
   letter-spacing: -4px;
-  color: #225d79;
+  color: #255f7b;
   line-height: .9;
   margin-bottom: clamp(16px, 2.5vh, 28px);
 }
 .ct-wrap p {
   font-size: clamp(14px, 1.3vw, 18px);
-  color: #444;
+  color: var(--text-body);
   line-height: 1.65;
   font-weight: 300;
   margin-bottom: clamp(24px, 4vh, 48px);

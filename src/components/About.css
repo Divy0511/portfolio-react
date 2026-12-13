@@ -55,7 +55,7 @@
   font-size: clamp(90px, 4vw, 56px);
   font-weight: 900;
   letter-spacing: -2.5px;
-  color: #8f1111;
+  color: #9f3434;
   line-height: 1.0;
   margin-bottom: clamp(12px, 1.8vh, 22px);
 }
@@ -88,7 +88,7 @@
 .exp-title {
   font-size: clamp(12px, 1.1vw, 15px);
   font-weight: 700;
-  color: #004d98;
+  color: #1a61a6;
   letter-spacing: -.2px;
 }
 
@@ -138,7 +138,7 @@
 .acard-v {
   font-size: clamp(12px, 1.1vw, 15px);
   font-weight: 700;
-  color: #004d98;
+  color: #1a61a6;
   letter-spacing: -.2px;
 }
 

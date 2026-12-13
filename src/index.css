@@ -5,6 +5,12 @@
   -webkit-font-smoothing: antialiased;
 }
 
+:root {
+  --text-body: #d1d5db;
+  --text-muted: #9ca3af;
+  --text-chart: #b6b6b6;
+}
+
 html, body, #root {
   height: 100%;
   background: #000;
